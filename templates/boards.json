@@ -1,0 +1,133 @@
+{
+  "AQA": {
+    "GCSE POLISH": {
+      "Paper 1 Listening - GCSE POLISH 8688/LH": "templates/covers/GCSE POLISH 8688-LH.pdf",
+      "Paper 2 Speaking - GCSE POLISH 8688/SH": "templates/covers/GCSE POLISH 8688-SH.pdf",
+      "Paper 3 Reading - GCSE POLISH 8688/RH": "templates/covers/GCSE POLISH 8688-RH.pdf",
+      "Paper 4 Writing - GCSE POLISH 8688/WH": "templates/covers/GCSE POLISH 8688-WH.pdf"
+    },
+    "GCSE PSYCHOLOGY": {
+      "Cognition and Behaviour - GCSE PSYCHOLOGY 8182/1": "templates/covers/GCSE PSYCHOLOGY 8182-1.pdf",
+      "Social Context and Behaviour - GCSE PSYCHOLOGY 8182/2": "templates/covers/GCSE PSYCHOLOGY 8182-2.pdf"
+    }
+  },
+  "CIE": {
+    "BUSINESS": {
+      "Short Answer & Data Response - BUSINESS 0774/11": "templates/covers/BUSINESS 0774-11.pdf",
+      "Case Study - BUSINESS 0774/21": "templates/covers/BUSINESS 0774-21.pdf"
+    },
+    "COMPUTER SCIENCE": {
+      "Computer Systems - COMPUTER SCIENCE 0984/11": "templates/covers/COMPUTER SCIENCE 0984-11.pdf",
+      "Algorithms, Programming & Logic - COMPUTER SCIENCE 0984/21": "templates/covers/COMPUTER SCIENCE 0984-21.pdf"
+    },
+    "DRAMA": {
+      "Paper 1 - DRAMA 0994/12": "templates/covers/DRAMA 0994-12.pdf",
+      "Practical work (performance) - DRAMA 0994/22": "templates/covers/DRAMA 0994-22.pdf"
+    },
+    "ECONOMICS": {
+      "Multiple Choice - ECONOMICS 0987/11": "templates/covers/ECONOMICS 0987-11.pdf",
+      "Structured Questions - ECONOMICS 0987/21": "templates/covers/ECONOMICS 0987-21.pdf"
+    },
+    "ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING)": {
+      "Reading & Writing - ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991/11": "templates/covers/ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991-11.pdf",
+      "Listening Multiple Choice - ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991/21": "templates/covers/ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991-21.pdf",
+      "Speaking - ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991/31": "templates/covers/ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991-31.pdf"
+    },
+    "FIRST LANGUAGE ENGLISH (ORAL ENDORSEMENT)": {
+      "Reading - FIRST LANGUAGE ENGLISH (ORAL ENDORSEMENT) 0990/11": "templates/covers/FIRST LANGUAGE ENGLISH (ORAL ENDORSEMENT) 0990-11.pdf",
+      "Directed Writing & Composition - FIRST LANGUAGE ENGLISH (ORAL ENDORSEMENT) 0990/21": "templates/covers/FIRST LANGUAGE ENGLISH (ORAL ENDORSEMENT) 0990-21.pdf"
+    },
+    "FIRST LANGUAGE FRENCH": {
+      "Reading & Directed Writing - FIRST LANGUAGE FRENCH 0501/01": "templates/covers/FIRST LANGUAGE FRENCH 0501-01.pdf",
+      "Writing - FIRST LANGUAGE FRENCH 0501/02": "templates/covers/FIRST LANGUAGE FRENCH 0501-02.pdf"
+    },
+    "FOREIGN LANGUAGE FRENCH": {
+      "Speaking - FOREIGN LANGUAGE FRENCH 7156/03": "templates/covers/FOREIGN LANGUAGE FRENCH 7156-03.pdf",
+      "Listening (Multiple Choice) - FOREIGN LANGUAGE FRENCH 7156/11": "templates/covers/FOREIGN LANGUAGE FRENCH 7156-11.pdf",
+      "Reading - FOREIGN LANGUAGE FRENCH 7156/21": "templates/covers/FOREIGN LANGUAGE FRENCH 7156-21.pdf",
+      "Writing - FOREIGN LANGUAGE FRENCH 7156/41": "templates/covers/FOREIGN LANGUAGE FRENCH 7156-41.pdf"
+    },
+    "FOREIGN LANGUAGE GERMAN": {
+      "Speaking - FOREIGN LANGUAGE GERMAN 7159/03": "templates/covers/FOREIGN LANGUAGE GERMAN 7159-03.pdf",
+      "Listening (Multiple Choice) - FOREIGN LANGUAGE GERMAN 7159/12": "templates/covers/FOREIGN LANGUAGE GERMAN 7159-12.pdf",
+      "Reading - FOREIGN LANGUAGE GERMAN 7159/22": "templates/covers/FOREIGN LANGUAGE GERMAN 7159-22.pdf",
+      "Writing - FOREIGN LANGUAGE GERMAN 7159/42": "templates/covers/FOREIGN LANGUAGE GERMAN 7159-42.pdf"
+    },
+    "FOREIGN LANGUAGE SPANISH": {
+      "Speaking - FOREIGN LANGUAGE SPANISH 7160/03": "templates/covers/FOREIGN LANGUAGE SPANISH 7160-03.pdf",
+      "Listening (Multiple Choice) - FOREIGN LANGUAGE SPANISH 7160/12": "templates/covers/FOREIGN LANGUAGE SPANISH 7160-12.pdf",
+      "Reading - FOREIGN LANGUAGE SPANISH 7160/22": "templates/covers/FOREIGN LANGUAGE SPANISH 7160-22.pdf",
+      "Writing - FOREIGN LANGUAGE SPANISH 7160/42": "templates/covers/FOREIGN LANGUAGE SPANISH 7160-42.pdf"
+    },
+    "GEOGRAPHY": {
+      "Physical Geography - GEOGRAPHY 0976/01": "templates/covers/GEOGRAPHY 0976-01.pdf",
+      "Human Geography - GEOGRAPHY 0976/02": "templates/covers/GEOGRAPHY 0976-02.pdf",
+      "Geographical Investigations - GEOGRAPHY 0976/04": "templates/covers/GEOGRAPHY 0976-04.pdf"
+    },
+    "MUSIC": {
+      "Listening - MUSIC 0978/12": "templates/covers/MUSIC 0978-12.pdf",
+      "Performing - MUSIC 0978/02": "templates/covers/MUSIC 0978-02.pdf",
+      "Composing - MUSIC 0978/03": "templates/covers/MUSIC 0978-03.pdf"
+    }
+  },
+  "Pearson Edexcel": {
+    "ART AND DESIGN: FINE ART": {
+      "PERSONAL PORTFOLIO - ART AND DESIGN: FINE ART 4FA1/01": "templates/covers/ART AND DESIGN: FINE ART 4FA1-01.pdf",
+      "EXTERNALLY SET ASSIGNMENT - ART AND DESIGN: FINE ART 4FA1/02": "templates/covers/ART AND DESIGN: FINE ART 4FA1-02.pdf"
+    },
+    "ART AND DESIGN: PHOTOGRAPHY": {
+      "PERSONAL PORTFOLIO - ART AND DESIGN: PHOTOGRAPHY 4PY1/01": "templates/covers/ART AND DESIGN: PHOTOGRAPHY 4PY1-01.pdf",
+      "EXTERNALLY SET ASSIGNMENT - ART AND DESIGN: PHOTOGRAPHY 4PY1/02": "templates/covers/ART AND DESIGN: PHOTOGRAPHY 4PY1-02.pdf"
+    },
+    "BIOLOGY TRIPPLE": {
+      "WRITTEN PAPER 1B - BIOLOGY TRIPPLE 4BI1/1B": "templates/covers/BIOLOGY TRIPPLE 4BI1-1B.pdf",
+      "WRITTEN PAPER 2B - BIOLOGY TRIPPLE 4BI1/2B": "templates/covers/BIOLOGY TRIPPLE 4BI1-2B.pdf"
+    },
+    "CHEMISTRY TRIPPLE": {
+      "WRITTEN PAPER 1C - CHEMISTRY TRIPPLE 4CH1/1C": "templates/covers/CHEMISTRY TRIPPLE 4CH1-1C.pdf",
+      "WRITTEN PAPER 2C - CHEMISTRY TRIPPLE 4CH1/2C": "templates/covers/CHEMISTRY TRIPPLE 4CH1-2C.pdf"
+    },
+    "ENGLISH LITERATURE": {
+      "POETRY & MODERN PROSE - ENGLISH LITERATURE 4ET1/01": "templates/covers/ENGLISH LITERATURE 4ET1-01.pdf",
+      "MOD.DRAMA/LIT.HERIT. CWK. - ENGLISH LITERATURE 4ET1/03": "templates/covers/ENGLISH LITERATURE 4ET1-03.pdf"
+    },
+    "FURTHER PURE MATHEMATICS": {
+      "WRITTEN PAPER 1 - FURTHER PURE MATHEMATICS 4PM1/01": "templates/covers/FURTHER PURE MATHEMATICS 4PM1-01.pdf",
+      "WRITTEN PAPER 2 - FURTHER PURE MATHEMATICS 4PM1/02": "templates/covers/FURTHER PURE MATHEMATICS 4PM1-02.pdf"
+    },
+    "GCSE PHYSICAL EDUCATION": {
+      "FITNESS AND BODY SYSTEMS - GCSE PHYSICAL EDUCATION 1PE0/01": "templates/covers/GCSE PHYSICAL EDUCATION 1PE0-01.pdf",
+      "HEALTH AND PERFORMANCE - GCSE PHYSICAL EDUCATION 1PE0/02": "templates/covers/GCSE PHYSICAL EDUCATION 1PE0-02.pdf",
+      "PRACTICAL PERFORMANCE - GCSE PHYSICAL EDUCATION 1PE0/03": "templates/covers/GCSE PHYSICAL EDUCATION 1PE0-03.pdf",
+      "PERSONAL EXERCISE PROG. - GCSE PHYSICAL EDUCATION 1PE0/04": "templates/covers/GCSE PHYSICAL EDUCATION 1PE0-04.pdf"
+    },
+    "HISTORY": {
+      "DEPTH STUDIES - HISTORY 4HI1/01": "templates/covers/HISTORY 4HI1-01.pdf",
+      "INVESTIGATION & BREADTH STUDIES - HISTORY 4HI1/02": "templates/covers/HISTORY 4HI1-02.pdf"
+    },
+    "HISTORY (MODULAR)": {
+      "DEPTH STUDIES - HISTORY (MODULAR) 4WHI1/01": "templates/covers/HISTORY (MODULAR) 4WHI1-01.pdf",
+      "INVESTIGATION & BREADTH STUDIES - HISTORY (MODULAR) 4WHI1/02": "templates/covers/HISTORY (MODULAR) 4WHI1-02.pdf"
+    },
+    "MATHEMATICS A": {
+      "WRITTEN PAPER 1H - MATHEMATICS A 4MA1/1H": "templates/covers/MATHEMATICS A 4MA1-1H.pdf",
+      "WRITTEN PAPER 2H - MATHEMATICS A 4MA1/2H": "templates/covers/MATHEMATICS A 4MA1-2H.pdf",
+      "WRITTEN PAPER 1F - MATHEMATICS A 4MA1/1F": "templates/covers/MATHEMATICS A 4MA1-1F.pdf",
+      "WRITTEN PAPER 2F - MATHEMATICS A 4MA1/2F": "templates/covers/MATHEMATICS A 4MA1-2F.pdf"
+    },
+    "PHYSICS TRIPPLE": {
+      "WRITTEN PAPER 1P - PHYSICS TRIPPLE 4PH1/1P": "templates/covers/PHYSICS TRIPPLE 4PH1-1P.pdf",
+      "WRITTEN PAPER 2P - PHYSICS TRIPPLE 4PH1/2P": "templates/covers/PHYSICS TRIPPLE 4PH1-2P.pdf"
+    },
+    "SCIENCE (DOUBLE AWARD)": {
+      "WRITTEN PAPER 1B - SCIENCE (DOUBLE AWARD) 4SD0/1B": "templates/covers/SCIENCE (DOUBLE AWARD) 4SD0-1B.pdf",
+      "WRITTEN PAPER 1C - SCIENCE (DOUBLE AWARD) 4SD0/1C": "templates/covers/SCIENCE (DOUBLE AWARD) 4SD0-1C.pdf",
+      "WRITTEN PAPER 1P - SCIENCE (DOUBLE AWARD) 4SD0/1P": "templates/covers/SCIENCE (DOUBLE AWARD) 4SD0-1P.pdf"
+    },
+    "SCIENCE (SINGLE AWARD)": {
+      "WRITTEN PAPER 1B - SCIENCE (SINGLE AWARD) 4SS0/1B": "templates/covers/SCIENCE (SINGLE AWARD) 4SS0-1B.pdf",
+      "WRITTEN PAPER 1C - SCIENCE (SINGLE AWARD) 4SS0/1C": "templates/covers/SCIENCE (SINGLE AWARD) 4SS0-1C.pdf",
+      "WRITTEN PAPER 1P - SCIENCE (SINGLE AWARD) 4SS0/1P": "templates/covers/SCIENCE (SINGLE AWARD) 4SS0-1P.pdf"
+    }
+  }
+}

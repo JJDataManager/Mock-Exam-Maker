@@ -1,0 +1,21 @@
+# Licensing & Project Notices
+
+Copyright (c) 2026 @JJDataManager.
+
+## 1. License (AGPL-3.0)
+This software ("Software") is licensed under the **GNU Affero General Public License, version 3.0** (AGPL-3.0), as published by the Free Software Foundation. A full copy of the license is provided in the `LICENSE` file distributed with this Software.
+
+Under the terms of the AGPL-3.0, you are free to use, study, modify, and distribute the Software (including making it available over a network), subject to the conditions of the AGPL-3.0—including providing corresponding source code as specified in the license. No additional restrictions beyond those permitted by AGPL-3.0 are imposed by this document.
+
+## 2. Ownership & Third-Party Components
+The author retains copyright in their original contributions to the Software as permitted under the AGPL-3.0.
+
+This Software may include or interact with third-party libraries or components, each governed by its own applicable license. Copyright notices and license information for third-party components are listed in `THIRD_PARTY_NOTICES.txt`.
+
+## 3. Intended Use & Exam Board / Trademark Notice
+This project is designed to help educators and individuals create mock or practice materials. It is not affiliated with, endorsed by, or sponsored by any examination board, certification body, school, or third-party organization.
+
+All third-party trademarks, service marks, logos, and brand names remain the property of their respective owners. Users are responsible for ensuring their use of any third-party marks, templates, or materials complies with applicable trademark, copyright, and institutional rules.
+
+## 4. Warranty & Liability
+Please refer to Sections 15, 16, and 17 of the GNU AGPL-3.0 (in the `LICENSE` file) for the warranty disclaimer and limitation of liability governing this Software. To the extent any additional non-restrictive notice applies, the Software is provided "AS IS" without warranty of any kind, to the fullest extent permitted by applicable law (including under the laws of Poland and the European Union, without limiting non-waivable statutory rights).
