@@ -2,18 +2,30 @@
 setlocal
 cd /d "%~dp0"
 
-echo [1/3] Generating third-party license file for this app's libraries...
-py -3.12 -m piplicenses --packages PySide6 shiboken6 PyMuPDF reportlab pillow fonttools --with-authors --with-urls --with-license-file --format=plain-vertical > THIRD_PARTY_LICENSES.txt
+set "PYTHON_CMD=python"
+py -3.12 --version >nul 2>&1
+if not errorlevel 1 set "PYTHON_CMD=py -3.12"
+
+echo [1/3] Collecting third-party licenses cleanly (no local PC paths)...
+%PYTHON_CMD% generate_licenses.py "THIRD_PARTY_LICENSES.txt"
 if errorlevel 1 (
     echo Failed to generate THIRD_PARTY_LICENSES.txt
     pause
     exit /b 1
 )
-py -3.12 -c "lines = open('THIRD_PARTY_LICENSES.raw.txt', encoding='utf-8').readlines(); open('THIRD_PARTY_LICENSES.txt', 'w', encoding='utf-8').writelines([l for l in lines if 'C:\\Users\\' not in l])"
-del "THIRD_PARTY_LICENSES.raw.txt"
 
-echo [2/3] Compiling ExamBuilderApp with PyInstaller...
-py -3.12 -m PyInstaller --noconfirm --onefile --windowed --name MockExamMaker --icon "icon.ico" --add-data "EULA.txt;." --add-data "LICENSE.txt;." --add-data "README.txt;." --add-data "templates;templates" main.py
+echo [2/3] Compiling MockExamMaker with PyInstaller...
+%PYTHON_CMD% -m PyInstaller --noconfirm --clean --onefile --windowed ^
+    --name MockExamMaker ^
+    --icon "Icon.ico" ^
+    --add-data "Icon.ico;." ^
+    --add-data "EULA.txt;." ^
+    --add-data "LICENSE.txt;." ^
+    --add-data "README.txt;." ^
+    --add-data "THIRD_PARTY_LICENSES.txt;." ^
+    --add-data "templates\boards.json;templates" ^
+    --add-data "templates\covers;templates\covers" ^
+    main.py
 if errorlevel 1 (
     echo PyInstaller build failed.
     pause

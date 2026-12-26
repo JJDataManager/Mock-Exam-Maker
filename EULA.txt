@@ -10,7 +10,7 @@ Under the terms of the AGPL-3.0, you are free to use, study, modify, and distrib
 ## 2. Ownership & Third-Party Components
 The author retains copyright in their original contributions to the Software as permitted under the AGPL-3.0.
 
-This Software may include or interact with third-party libraries or components, each governed by its own applicable license. Copyright notices and license information for third-party components are listed in `THIRD_PARTY_NOTICES.txt`.
+This Software may include or interact with third-party libraries or components, each governed by its own applicable license. Copyright notices and license information for third-party components are listed in `THIRD_PARTY_LICENSES.txt` (and viewable in the app under Licenses).
 
 ## 3. Intended Use & Exam Board / Trademark Notice
 This project is designed to help educators and individuals create mock or practice materials. It is not affiliated with, endorsed by, or sponsored by any examination board, certification body, school, or third-party organization.

@@ -1,133 +1,881 @@
 {
   "AQA": {
-    "GCSE POLISH": {
-      "Paper 1 Listening - GCSE POLISH 8688/LH": "templates/covers/GCSE POLISH 8688-LH.pdf",
-      "Paper 2 Speaking - GCSE POLISH 8688/SH": "templates/covers/GCSE POLISH 8688-SH.pdf",
-      "Paper 3 Reading - GCSE POLISH 8688/RH": "templates/covers/GCSE POLISH 8688-RH.pdf",
-      "Paper 4 Writing - GCSE POLISH 8688/WH": "templates/covers/GCSE POLISH 8688-WH.pdf"
-    },
-    "GCSE PSYCHOLOGY": {
-      "Cognition and Behaviour - GCSE PSYCHOLOGY 8182/1": "templates/covers/GCSE PSYCHOLOGY 8182-1.pdf",
-      "Social Context and Behaviour - GCSE PSYCHOLOGY 8182/2": "templates/covers/GCSE PSYCHOLOGY 8182-2.pdf"
+    "subjects": {
+      "Other Exam (Blank / Custom)": {
+        "Blank / Custom Paper": {
+          "blank": true,
+          "fields": {}
+        }
+      },
+      "GCSE POLISH": {
+        "8688/LH": {
+          "fields": {
+            "exam_subject_name": "POLISH",
+            "exam_tier_higher_or_foundation": "H",
+            "exam_tier_paper-number_name": "Higher Tier  Paper 1 Listening",
+            "date": null,
+            "morning_or_afternoon_test": null,
+            "time_allowed": "Time allowed: 45 minutes",
+            "materials": "You will need no other materials.",
+            "instructions": "You must not use a dictionary.\nUse black ink or black ball-point pen.\nFill in the boxes at the top of this page.\nDo not open this book until you are told to do so.\nThis is what you should do for each item.\nAfter the question number is announced, there will be a pause to allow you to read the instructions and questions.\nListen carefully to the recording and read the questions again.\nListen to the recording again, and then answer the questions.\nWhen the next question is about to start you will hear a bleep like this (*).\nYou may write at any time during the test.\nIn Section A, answer the questions in English.\nIn Section B, answer the questions in Polish.\nYou must answer all the questions in the spaces provided.\nDo not write outside the box around each page or on blank pages.\nIf you need extra space for your answer(s), use the lined pages at the end of this book.\nWrite the question number against your answer(s).\nWrite neatly and put down all the information you are asked to give.\nAsk any questions now.\nYou must not ask questions or interrupt during the test.\nYou now have five minutes to read through the question paper.\nYou may make notes during this time.\nYou may open your answer book now.\nThe test starts now.",
+            "information": "The marks for questions are shown in brackets.\nThe maximum mark for this paper is 50.",
+            "exam_code": "8688/LH",
+            "question_numbers": null,
+            "question_marks": null,
+            "total_question_marks": null
+          }
+        },
+        "8688/RH": {
+          "fields": {
+            "exam_subject_name": "POLISH",
+            "exam_tier_higher_or_foundation": "H",
+            "exam_tier_paper-number_name": "Higher Tier  Paper 3 Reading",
+            "date": null,
+            "morning_or_afternoon_test": null,
+            "time_allowed": "Time allowed: 1 hour",
+            "materials": "You will need no other materials.",
+            "instructions": "You must not use a dictionary.\nUse black ink or black ball-point pen.\nFill in the boxes at the top of this page.\nAnswer all questions.\nYou must answer the questions in the spaces provided. Do not write outside the box around each page or on blank pages.\nIf you need extra space for your answer(s), use the lined pages at the end of this book. Write the question number against your answer(s).\nIn Section A, answer the questions in English.\nIn Section B, answer the questions in Polish.\nIn Section C, translate the passage into English.\nDo all rough work in this answer book. Cross through any work you do not want to be marked.",
+            "information": "The marks for questions are shown in brackets.\nThe maximum mark for this paper is 60.",
+            "exam_code": "8688/RH",
+            "question_numbers": null,
+            "question_marks": null,
+            "total_question_marks": null
+          }
+        },
+        "8688/WH": {
+          "fields": {
+            "exam_subject_name": "POLISH",
+            "exam_tier_higher_or_foundation": "H",
+            "exam_tier_paper-number_name": "Higher Tier  Paper 4 Writing",
+            "date": null,
+            "morning_or_afternoon_test": null,
+            "time_allowed": "Time allowed: 1 hour 15 minutes",
+            "materials": "You will need no other materials.",
+            "instructions": "You must not use a dictionary.\nUse black ink or black ball-point pen.\nFill in the boxes at the top of this page.\nYou must answer three questions.\nYou must answer either\nQuestion 1.1 or Question 1.2. Do not answer both of these questions.\nYou must answer either Question 2.1 or Question 2.2. Do not answer both of these questions.\nYou must answer Question 3.\nAnswer all questions in Polish.\nYou must answer the questions in the spaces provided. Do not write outside the box around each page or on blank pages.\nIf you need extra space for your answer(s), use the lined pages at the end of this book. Write the question number against your answer(s).\nDo all rough work in this answer book. Cross through any work you do not want to be marked.",
+            "information": "The marks for questions are shown in brackets.\nThe maximum mark for this paper is 60.\nIn order to score the highest marks for Question 1.1/Question 1.2, you must write something about each bullet point. You must use a variety of vocabulary and structures and include your opinions.\nIn order to score the highest marks for Question 2.1/Question 2.2, you must write something about both bullet points. You must use a variety of vocabulary and structures and include your opinions and reasons.",
+            "exam_code": "8688/WH",
+            "question_numbers": null,
+            "question_marks": null,
+            "total_question_marks": null
+          }
+        }
+      },
+      "GCSE PSYCHOLOGY": {
+        "8182/1": {
+          "fields": {
+            "exam_subject_name": "PSYCHOLOGY",
+            "exam_tier_higher_or_foundation": null,
+            "exam_tier_paper-number_name": "Paper 1 Cognition and Behaviour",
+            "date": null,
+            "morning_or_afternoon_test": null,
+            "time_allowed": "Time allowed: 1 hour 45 minutes",
+            "materials": "For this paper you may use:\na calculator.",
+            "instructions": "Use black ink or black ball-point pen.\nFill in the boxes at the top of this page.\nAnswer all questions.\nYou must answer the questions in the spaces provided. Do not write outside the box around each page or on blank pages.\nIf you need extra space for your answer(s), use the lined pages at the end of this book. Write the question number against your answer(s).\nDo all rough work in this book. Cross through any work you do not want to be marked.",
+            "information": "The marks for questions are shown in brackets.\nThe maximum mark for this paper is 100.\nQuestion 21 is a synoptic question in which you will be rewarded for your ability to draw together different areas of knowledge and understanding from across the full course of study.\nQuestions should be answered in continuous prose.\nYou will be assessed on your ability to:\n– use good English\n– organise information clearly\n– use specialist vocabulary where appropriate.",
+            "exam_code": "8182/1",
+            "question_numbers": null,
+            "question_marks": null,
+            "total_question_marks": null
+          }
+        },
+        "8182/2": {
+          "fields": {
+            "exam_subject_name": "PSYCHOLOGY",
+            "exam_tier_higher_or_foundation": null,
+            "exam_tier_paper-number_name": "Paper 2 Social Context and Behaviour",
+            "date": null,
+            "morning_or_afternoon_test": null,
+            "time_allowed": "Time allowed: 1 hour 45 minutes",
+            "materials": "For this paper you may use:\na calculator.",
+            "instructions": "Use black ink or black ball-point pen.\nFill in the boxes at the top of this page.\nAnswer all questions.\nYou must answer the questions in the spaces provided. Do not write outside the box around each page or on blank pages.\nIf you need extra space for your answer(s), use the lined pages at the end of this book. Write the question number against your answer(s).\nDo all rough work in this book. Cross through any work you do not want to be marked.",
+            "information": "The marks for questions are shown in brackets.\nThe maximum mark for this paper is 100.\nQuestion 19 is a synoptic question in which you will be rewarded for your ability to draw together different areas of knowledge and understanding from across the full course of study.\nQuestions should be answered in continuous prose. You will be assessed on your ability to:\n– use good English\n– organise information clearly\n– use specialist vocabulary where appropriate.",
+            "exam_code": "8182/2",
+            "question_numbers": null,
+            "question_marks": null,
+            "total_question_marks": null
+          }
+        }
+      }
     }
   },
-  "CIE": {
-    "BUSINESS": {
-      "Short Answer & Data Response - BUSINESS 0774/11": "templates/covers/BUSINESS 0774-11.pdf",
-      "Case Study - BUSINESS 0774/21": "templates/covers/BUSINESS 0774-21.pdf"
-    },
-    "COMPUTER SCIENCE": {
-      "Computer Systems - COMPUTER SCIENCE 0984/11": "templates/covers/COMPUTER SCIENCE 0984-11.pdf",
-      "Algorithms, Programming & Logic - COMPUTER SCIENCE 0984/21": "templates/covers/COMPUTER SCIENCE 0984-21.pdf"
-    },
-    "DRAMA": {
-      "Paper 1 - DRAMA 0994/12": "templates/covers/DRAMA 0994-12.pdf",
-      "Practical work (performance) - DRAMA 0994/22": "templates/covers/DRAMA 0994-22.pdf"
-    },
-    "ECONOMICS": {
-      "Multiple Choice - ECONOMICS 0987/11": "templates/covers/ECONOMICS 0987-11.pdf",
-      "Structured Questions - ECONOMICS 0987/21": "templates/covers/ECONOMICS 0987-21.pdf"
-    },
-    "ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING)": {
-      "Reading & Writing - ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991/11": "templates/covers/ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991-11.pdf",
-      "Listening Multiple Choice - ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991/21": "templates/covers/ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991-21.pdf",
-      "Speaking - ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991/31": "templates/covers/ENGLISH AS A SECOND LANGUAGE (COUNT-IN SPEAKING) 0991-31.pdf"
-    },
-    "FIRST LANGUAGE ENGLISH (ORAL ENDORSEMENT)": {
-      "Reading - FIRST LANGUAGE ENGLISH (ORAL ENDORSEMENT) 0990/11": "templates/covers/FIRST LANGUAGE ENGLISH (ORAL ENDORSEMENT) 0990-11.pdf",
-      "Directed Writing & Composition - FIRST LANGUAGE ENGLISH (ORAL ENDORSEMENT) 0990/21": "templates/covers/FIRST LANGUAGE ENGLISH (ORAL ENDORSEMENT) 0990-21.pdf"
-    },
-    "FIRST LANGUAGE FRENCH": {
-      "Reading & Directed Writing - FIRST LANGUAGE FRENCH 0501/01": "templates/covers/FIRST LANGUAGE FRENCH 0501-01.pdf",
-      "Writing - FIRST LANGUAGE FRENCH 0501/02": "templates/covers/FIRST LANGUAGE FRENCH 0501-02.pdf"
-    },
-    "FOREIGN LANGUAGE FRENCH": {
-      "Speaking - FOREIGN LANGUAGE FRENCH 7156/03": "templates/covers/FOREIGN LANGUAGE FRENCH 7156-03.pdf",
-      "Listening (Multiple Choice) - FOREIGN LANGUAGE FRENCH 7156/11": "templates/covers/FOREIGN LANGUAGE FRENCH 7156-11.pdf",
-      "Reading - FOREIGN LANGUAGE FRENCH 7156/21": "templates/covers/FOREIGN LANGUAGE FRENCH 7156-21.pdf",
-      "Writing - FOREIGN LANGUAGE FRENCH 7156/41": "templates/covers/FOREIGN LANGUAGE FRENCH 7156-41.pdf"
-    },
-    "FOREIGN LANGUAGE GERMAN": {
-      "Speaking - FOREIGN LANGUAGE GERMAN 7159/03": "templates/covers/FOREIGN LANGUAGE GERMAN 7159-03.pdf",
-      "Listening (Multiple Choice) - FOREIGN LANGUAGE GERMAN 7159/12": "templates/covers/FOREIGN LANGUAGE GERMAN 7159-12.pdf",
-      "Reading - FOREIGN LANGUAGE GERMAN 7159/22": "templates/covers/FOREIGN LANGUAGE GERMAN 7159-22.pdf",
-      "Writing - FOREIGN LANGUAGE GERMAN 7159/42": "templates/covers/FOREIGN LANGUAGE GERMAN 7159-42.pdf"
-    },
-    "FOREIGN LANGUAGE SPANISH": {
-      "Speaking - FOREIGN LANGUAGE SPANISH 7160/03": "templates/covers/FOREIGN LANGUAGE SPANISH 7160-03.pdf",
-      "Listening (Multiple Choice) - FOREIGN LANGUAGE SPANISH 7160/12": "templates/covers/FOREIGN LANGUAGE SPANISH 7160-12.pdf",
-      "Reading - FOREIGN LANGUAGE SPANISH 7160/22": "templates/covers/FOREIGN LANGUAGE SPANISH 7160-22.pdf",
-      "Writing - FOREIGN LANGUAGE SPANISH 7160/42": "templates/covers/FOREIGN LANGUAGE SPANISH 7160-42.pdf"
-    },
-    "GEOGRAPHY": {
-      "Physical Geography - GEOGRAPHY 0976/01": "templates/covers/GEOGRAPHY 0976-01.pdf",
-      "Human Geography - GEOGRAPHY 0976/02": "templates/covers/GEOGRAPHY 0976-02.pdf",
-      "Geographical Investigations - GEOGRAPHY 0976/04": "templates/covers/GEOGRAPHY 0976-04.pdf"
-    },
-    "MUSIC": {
-      "Listening - MUSIC 0978/12": "templates/covers/MUSIC 0978-12.pdf",
-      "Performing - MUSIC 0978/02": "templates/covers/MUSIC 0978-02.pdf",
-      "Composing - MUSIC 0978/03": "templates/covers/MUSIC 0978-03.pdf"
+  "Cambridge": {
+    "subjects": {
+      "Other Exam (Blank / Custom)": {
+        "Blank / Custom Paper": {
+          "blank": true,
+          "fields": {}
+        }
+      },
+      "BUSINESS": {
+        "0774/11": {
+          "fields": {
+            "exam_subject_name": "BUSINESS",
+            "exam_paper": "Paper 1 Short Answer and Data Response",
+            "mock_exam_text": null,
+            "exam_code": "0774/11",
+            "exam_length": "1 hour 30 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen.\nYou may use an HB pencil for any diagrams or graphs.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen.\nDo not use correction fluid or tape.\nDo not write on any bar codes.\nYou may use a calculator.",
+            "information": "The total mark for this paper is 80.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        },
+        "0774/21": {
+          "fields": {
+            "exam_subject_name": "BUSINESS",
+            "exam_paper": "Paper 2 Case Study",
+            "mock_exam_text": null,
+            "exam_code": "0774/21",
+            "exam_length": "1 hour 30 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "You will need: Insert (enclosed)",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen.\nYou may use an HB pencil for any diagrams or graphs.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen.\nDo not use correction fluid or tape.\nDo not write on any bar codes.\nYou may use a calculator.",
+            "information": "The total mark for this paper is 80.\nThe number of marks for each question or part question is shown in brackets [ ].\nThe insert contains the case study.",
+            "number_of_pages": null
+          }
+        }
+      },
+      "COMPUTER SCIENCE": {
+        "0984/11": {
+          "fields": {
+            "exam_subject_name": "COMPUTER SCIENCE",
+            "exam_paper": "Paper 1 Computer Systems",
+            "mock_exam_text": null,
+            "exam_code": "0984/11",
+            "exam_length": "1 hour 45 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen.\nYou may use an HB pencil for any diagrams or graphs.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nCalculators must not be used in this paper.",
+            "information": "The total mark for this paper is 75.\nThe number of marks for each question or part question is shown in brackets [ ].\nNo marks will be awarded for using brand names of software packages or hardware.",
+            "number_of_pages": null
+          }
+        },
+        "0984/21": {
+          "fields": {
+            "exam_subject_name": "COMPUTER SCIENCE",
+            "exam_paper": "Paper 2 Algorithms, Programming and Logic",
+            "mock_exam_text": null,
+            "exam_code": "0984/21",
+            "exam_length": "1 hour 45 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen.\nYou may use an HB pencil for any diagrams or graphs.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nCalculators must not be used in this paper.",
+            "information": "The total mark for this paper is 75.\nThe number of marks for each question or part question is shown in brackets [ ].\nNo marks will be awarded for using brand names of software packages or hardware.",
+            "number_of_pages": null
+          }
+        }
+      },
+      "DRAMA": {
+        "0994/12": {
+          "fields": {
+            "exam_subject_name": "DRAMA",
+            "exam_paper": "Paper 1",
+            "mock_exam_text": null,
+            "exam_code": "0994/12",
+            "exam_length": "2 hours 30 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "You will need: Copy of pre-release material",
+            "instructions": "Section A: answer all questions.\nSection B: answer Question 7 and one other question.\nSection C: answer both questions.\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nThe questions in this paper are based on the play extracts from the pre-release material and a devised piece that you have performed.\nA copy of the pre-release material is provided with this question paper.",
+            "information": "The total mark for this paper is 80.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        }
+      },
+      "ECONOMICS": {
+        "0987/11": {
+          "fields": {
+            "exam_subject_name": "ECONOMICS",
+            "exam_paper": "Paper 1 Multiple Choice",
+            "mock_exam_text": null,
+            "exam_code": "0987/11",
+            "exam_length": "1 hour",
+            "where_to_answer_paper_or_lined": "You must answer on the multiple choice answer sheet.",
+            "materials_needed": "You will need: Multiple choice answer sheet\nSoft clean eraser\nSoft pencil (type B or HB is recommended)",
+            "instructions": "There are thirty questions on this paper.\nAnswer all questions.\nFor each question there are four possible answers A, B, C and D.\nChoose the one you consider correct and record your choice in soft pencil on the multiple choice answer sheet.\nFollow the instructions on the multiple choice answer sheet.\nWrite in soft pencil.\nWrite your name, centre number and candidate number on the multiple choice answer sheet in the spaces provided unless this has been done for you.\nDo not use correction fluid.\nDo not write on any bar codes.\nYou may use a calculator.",
+            "information": "The total mark for this paper is 30.\nEach correct answer will score one mark.\nAny rough working should be done on this question paper.",
+            "number_of_pages": null
+          }
+        },
+        "0987/21": {
+          "fields": {
+            "exam_subject_name": "ECONOMICS",
+            "exam_paper": "Paper 2 Structured Questions",
+            "mock_exam_text": null,
+            "exam_code": "0987/21",
+            "exam_length": "2 hours",
+            "where_to_answer_paper_or_lined": "You must answer on the enclosed answer booklet.",
+            "materials_needed": "You will need: Answer booklet (enclosed)",
+            "instructions": "Answer four questions in total:\nSection A: answer Question 1.\nSection B: answer three questions.\nFollow the instructions on the front cover of the answer booklet. If you need additional answer paper, ask the invigilator for a continuation booklet.\nYou may use a calculator.",
+            "information": "The total mark for this paper is 90.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        }
+      },
+      "ENGLISH AS A SECOND LANGUAGE": {
+        "0991/11": {
+          "fields": {
+            "exam_subject_name": "ENGLISH AS A SECOND LANGUAGE",
+            "exam_paper": "Paper 1 Reading and Writing",
+            "mock_exam_text": null,
+            "exam_code": "0991/11",
+            "exam_length": "2 hours",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 60.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        },
+        "0991/21": {
+          "fields": {
+            "exam_subject_name": "ENGLISH AS A SECOND LANGUAGE",
+            "exam_paper": "Paper 2 Listening",
+            "mock_exam_text": null,
+            "exam_code": "0991/21",
+            "exam_length": "50 minutes",
+            "where_to_answer_paper_or_lined": "You must transfer your answers onto the multiple choice answer sheet.",
+            "materials_needed": "You will need: Multiple choice answer sheet\nSoft clean eraser\nSoft pencil (type B or HB is recommended)",
+            "instructions": "There are 40 questions on this paper.\nAnswer all questions.\nYou will have 6 minutes to transfer your answers from the question paper onto the multiple choice answer sheet.\nFollow the instructions on the multiple choice answer sheet.\nShade one letter only for Questions 1 to 40.\nWrite in soft pencil.\nWrite your name, centre number and candidate number on the multiple choice answer sheet in the spaces provided unless this has been done for you.\nDo not use correction fluid.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 40.\nEach correct answer will score one mark.\nAny rough working should be done on this question paper.",
+            "number_of_pages": null
+          }
+        }
+      },
+      "FIRST LANGUAGE ENGLISH": {
+        "0990/11": {
+          "fields": {
+            "exam_subject_name": "FIRST LANGUAGE ENGLISH",
+            "exam_paper": "Paper 1 Reading",
+            "mock_exam_text": null,
+            "exam_code": "0990/11",
+            "exam_length": "2 hours",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "You will need: Insert (enclosed)",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nIf additional space is needed, you should use the lined pages at the end of this booklet; the question number or numbers must be clearly shown.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 80.\nThe number of marks for each question or part question is shown in brackets [ ].\nThe insert contains the reading texts.",
+            "number_of_pages": null
+          }
+        },
+        "0990/21": {
+          "fields": {
+            "exam_subject_name": "FIRST LANGUAGE ENGLISH",
+            "exam_paper": "Paper 2 Directed Writing and Composition",
+            "mock_exam_text": null,
+            "exam_code": "0990/21",
+            "exam_length": "2 hours",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "You will need: Insert (enclosed)",
+            "instructions": "Answer two questions in total:\nSection A: answer Question 1.\nSection B: answer one question.\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nIf additional space is needed, you should use the lined pages at the end of this booklet; the question number or numbers must be clearly shown.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 80.\nThe number of marks for each question or part question is shown in brackets [ ].\nThe insert contains the reading texts.",
+            "number_of_pages": null
+          }
+        }
+      },
+      "FIRST LANGUAGE FRENCH": {
+        "0501/01": {
+          "fields": {
+            "exam_subject_name": "FIRST LANGUAGE FRENCH",
+            "exam_paper": "Paper 1 Reading and Directed Writing",
+            "mock_exam_text": null,
+            "exam_code": "0501/01",
+            "exam_length": "2 hours",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "You will need: Insert (enclosed)",
+            "instructions": "Answer all questions in French.\nUse a black or dark blue pen.\nDo not use an erasable pen or correction fluid.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 50.\nThe number of marks for each question or part question is shown in brackets [ ].\nThe insert contains the reading texts.",
+            "number_of_pages": null
+          }
+        },
+        "0501/02": {
+          "fields": {
+            "exam_subject_name": "FIRST LANGUAGE FRENCH",
+            "exam_paper": "Paper 2 Writing",
+            "mock_exam_text": null,
+            "exam_code": "0501/02",
+            "exam_length": "2 hours",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer two questions, one from Section A and one from Section B.\nUse a black or dark blue pen.\nDo not use an erasable pen or correction fluid.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 50.\nEach question is worth 25 marks.",
+            "number_of_pages": null
+          }
+        }
+      },
+      "FRENCH": {
+        "7156/11": {
+          "fields": {
+            "exam_subject_name": "FRENCH",
+            "exam_paper": "Paper 1 Listening",
+            "mock_exam_text": null,
+            "exam_code": "7156/11",
+            "exam_length": "50 minutes",
+            "where_to_answer_paper_or_lined": "You must transfer your answers onto the multiple choice answer sheet.",
+            "materials_needed": "You will need: Multiple choice answer sheet\nSoft clean eraser\nSoft pencil (type B or HB is recommended)",
+            "instructions": "There are 37 questions on this paper.\nAnswer all questions.\nYou will have 6 minutes to transfer your answers from the question paper onto the multiple choice answer sheet.\nFollow the instructions on the multiple choice answer sheet.\nShade one letter only for Questions 1 to 34 and two letters for Questions 35 to 37.\nWrite in soft pencil. Write your name, centre number and candidate number on the multiple choice answer sheet in the spaces provided unless this has been done for you.\nDo not use correction fluid.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 40.\nEach correct answer will score one mark.\nAny rough working should be done on this question paper.",
+            "number_of_pages": null
+          }
+        },
+        "7156/21": {
+          "fields": {
+            "exam_subject_name": "FRENCH",
+            "exam_paper": "Paper 2 Reading",
+            "mock_exam_text": null,
+            "exam_code": "7156/21",
+            "exam_length": "1 hour",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 45.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        },
+        "7156/41": {
+          "fields": {
+            "exam_subject_name": "FRENCH",
+            "exam_paper": "Paper 4 Writing",
+            "mock_exam_text": null,
+            "exam_code": "7156/41",
+            "exam_length": "1 hour",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer three questions in total:\nAnswer Question 1.\nAnswer Question 2.\nAnswer either Question 3(a) or Question 3(b).\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 45.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        }
+      },
+      "GERMAN": {
+        "7159/12": {
+          "fields": {
+            "exam_subject_name": "GERMAN",
+            "exam_paper": "Paper 1 Listening",
+            "mock_exam_text": null,
+            "exam_code": "7159/12",
+            "exam_length": "50 minutes",
+            "where_to_answer_paper_or_lined": "You must transfer your answers onto the multiple choice answer sheet.",
+            "materials_needed": "You will need: Multiple choice answer sheet\nSoft clean eraser\nSoft pencil (type B or HB is recommended)",
+            "instructions": "There are 37 questions on this paper.\nAnswer all questions.\nYou will have 6 minutes to transfer your answers from the question paper onto the multiple choice answer sheet.\nFollow the instructions on the multiple choice answer sheet.\nShade one letter only for Questions 1 to 34 and two letters for Questions 35 to 37.\nWrite in soft pencil.\nWrite your name, centre number and candidate number on the multiple choice answer sheet in the spaces provided unless this has been done for you.\nDo not use correction fluid.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 40.\nEach correct answer will score one mark.\nAny rough working should be done on this question paper.",
+            "number_of_pages": null
+          }
+        },
+        "7159/22": {
+          "fields": {
+            "exam_subject_name": "GERMAN",
+            "exam_paper": "Paper 2 Reading",
+            "mock_exam_text": null,
+            "exam_code": "7159/22",
+            "exam_length": "1 hour",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 45.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        },
+        "7159/42": {
+          "fields": {
+            "exam_subject_name": "GERMAN",
+            "exam_paper": "Paper 4 Writing",
+            "mock_exam_text": null,
+            "exam_code": "7159/42",
+            "exam_length": "1 hour",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer three questions in total:\nAnswer Question 1.\nAnswer Question 2.\nAnswer either Question 3(a) or Question 3(b).\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 45.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        }
+      },
+      "SPANISH": {
+        "7160/12": {
+          "fields": {
+            "exam_subject_name": "SPANISH",
+            "exam_paper": "Paper 1 Listening",
+            "mock_exam_text": null,
+            "exam_code": "7160/12",
+            "exam_length": "50 minutes",
+            "where_to_answer_paper_or_lined": "You must transfer your answers onto the multiple choice answer sheet.",
+            "materials_needed": "You will need: Multiple choice answer sheet\nSoft clean eraser\nSoft pencil (type B or HB is recommended)",
+            "instructions": "There are 37 questions on this paper.\nAnswer all questions.\nYou will have 6 minutes to transfer your answers from the question paper onto the multiple choice answer sheet.\nFollow the instructions on the multiple choice answer sheet.\nShade one letter only for Questions 1 to 34 and two letters for Questions 35 to 37.\nWrite in soft pencil.\nWrite your name, centre number and candidate number on the multiple choice answer sheet in the spaces provided unless this has been done for you.\nDo not use correction fluid.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 40.\nEach correct answer will score one mark.\nAny rough working should be done on this question paper.",
+            "number_of_pages": null
+          }
+        },
+        "7160/22": {
+          "fields": {
+            "exam_subject_name": "SPANISH",
+            "exam_paper": "Paper 2 Reading",
+            "mock_exam_text": null,
+            "exam_code": "7160/22",
+            "exam_length": "1 hour",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 45.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        },
+        "7160/42": {
+          "fields": {
+            "exam_subject_name": "SPANISH",
+            "exam_paper": "Paper 4 Writing",
+            "mock_exam_text": null,
+            "exam_code": "7160/42",
+            "exam_length": "1 hour",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer three questions in total:\nAnswer Question 1.\nAnswer Question 2.\nAnswer either Question 3(a) or Question 3(b).\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nDictionaries are not allowed.",
+            "information": "The total mark for this paper is 45.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        }
+      },
+      "GEOGRAPHY": {
+        "0976/12": {
+          "fields": {
+            "exam_subject_name": "GEOGRAPHY",
+            "exam_paper": "Paper 1 Physical Geography",
+            "mock_exam_text": null,
+            "exam_code": "0976/12",
+            "exam_length": "1 hour 45 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "You will need: Insert (enclosed), Ruler, Calculator, Protractor",
+            "instructions": "Answer three questions in total, one from each section.\nUse a black or dark blue pen. You may use an HB pencil for any diagrams or graphs.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nIf additional space is needed, you should use the lined pages at the end of this booklet; the question number or numbers must be clearly shown.",
+            "information": "The total mark for this paper is 75.\nThe number of marks for each question or part question is shown in brackets [ ].\nThe insert contains additional resources referred to in the questions.\n\nLEDCs – Less Economically Developed Countries\nMEDCs – More Economically Developed Countries",
+            "number_of_pages": null
+          }
+        },
+        "0976/22": {
+          "fields": {
+            "exam_subject_name": "GEOGRAPHY",
+            "exam_paper": "Paper 2 Human Geography",
+            "mock_exam_text": null,
+            "exam_code": "0976/22",
+            "exam_length": "1 hour 45 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "You will need: Insert (enclosed), Plain paper, 1:50 000 survey map (enclosed), Protractor, Calculator, Ruler",
+            "instructions": "Answer all questions. Use a black or dark blue pen. You may use an HB pencil for any diagrams or graphs.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nIf additional space is needed, you should use the lined pages at the end of this booklet; the question number or numbers must be clearly shown.",
+            "information": "The total mark for this paper is 60.\nThe number of marks for each question or part question is shown in brackets [ ].\nThe insert contains additional resources referred to in the questions.",
+            "number_of_pages": null
+          }
+        },
+        "0976/42": {
+          "fields": {
+            "exam_subject_name": "GEOGRAPHY",
+            "exam_paper": "Paper 4 Geographical Investigations",
+            "mock_exam_text": null,
+            "exam_code": "0976/42",
+            "exam_length": "1 hour 30 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "You will need: Insert (enclosed), Calculator, Ruler",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen. You may use an HB pencil for any diagrams or graphs.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nIf additional space is needed, you should use the lined pages at the end of this booklet; the question number or numbers must be clearly shown.",
+            "information": "The total mark for this paper is 60.\nThe number of marks for each question or part question is shown in brackets [ ].\nThe insert contains additional resources referred to in the questions.\n\nLEDCs – Less Economically Developed Countries\nMEDCs – More Economically Developed Countries",
+            "number_of_pages": null
+          }
+        }
+      },
+      "MUSIC": {
+        "0978/12": {
+          "fields": {
+            "exam_subject_name": "MUSIC",
+            "exam_paper": "Paper 1 Listening",
+            "mock_exam_text": null,
+            "exam_code": "0978/12",
+            "exam_length": "1 hour 15 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "You will need: Insert (enclosed)",
+            "instructions": "Answer all questions in Sections A, B and C.\nSection D: answer all questions on the one Set Work you have studied, in the space provided.\nThere will be time for you to look at the questions before you hear each extract of music. You may find it helpful to make notes on the music as you listen.\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen or correction fluid.\nDo not write on any bar codes.\nYou may use an HB pencil for any music.\nThe insert contains the scores for Music C1 and your chosen Set Work in Section D.",
+            "information": "The total mark for this paper is 70.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        }
+      }
     }
   },
   "Pearson Edexcel": {
-    "ART AND DESIGN: FINE ART": {
-      "PERSONAL PORTFOLIO - ART AND DESIGN: FINE ART 4FA1/01": "templates/covers/ART AND DESIGN: FINE ART 4FA1-01.pdf",
-      "EXTERNALLY SET ASSIGNMENT - ART AND DESIGN: FINE ART 4FA1/02": "templates/covers/ART AND DESIGN: FINE ART 4FA1-02.pdf"
-    },
-    "ART AND DESIGN: PHOTOGRAPHY": {
-      "PERSONAL PORTFOLIO - ART AND DESIGN: PHOTOGRAPHY 4PY1/01": "templates/covers/ART AND DESIGN: PHOTOGRAPHY 4PY1-01.pdf",
-      "EXTERNALLY SET ASSIGNMENT - ART AND DESIGN: PHOTOGRAPHY 4PY1/02": "templates/covers/ART AND DESIGN: PHOTOGRAPHY 4PY1-02.pdf"
-    },
-    "BIOLOGY TRIPPLE": {
-      "WRITTEN PAPER 1B - BIOLOGY TRIPPLE 4BI1/1B": "templates/covers/BIOLOGY TRIPPLE 4BI1-1B.pdf",
-      "WRITTEN PAPER 2B - BIOLOGY TRIPPLE 4BI1/2B": "templates/covers/BIOLOGY TRIPPLE 4BI1-2B.pdf"
-    },
-    "CHEMISTRY TRIPPLE": {
-      "WRITTEN PAPER 1C - CHEMISTRY TRIPPLE 4CH1/1C": "templates/covers/CHEMISTRY TRIPPLE 4CH1-1C.pdf",
-      "WRITTEN PAPER 2C - CHEMISTRY TRIPPLE 4CH1/2C": "templates/covers/CHEMISTRY TRIPPLE 4CH1-2C.pdf"
-    },
-    "ENGLISH LITERATURE": {
-      "POETRY & MODERN PROSE - ENGLISH LITERATURE 4ET1/01": "templates/covers/ENGLISH LITERATURE 4ET1-01.pdf",
-      "MOD.DRAMA/LIT.HERIT. CWK. - ENGLISH LITERATURE 4ET1/03": "templates/covers/ENGLISH LITERATURE 4ET1-03.pdf"
-    },
-    "FURTHER PURE MATHEMATICS": {
-      "WRITTEN PAPER 1 - FURTHER PURE MATHEMATICS 4PM1/01": "templates/covers/FURTHER PURE MATHEMATICS 4PM1-01.pdf",
-      "WRITTEN PAPER 2 - FURTHER PURE MATHEMATICS 4PM1/02": "templates/covers/FURTHER PURE MATHEMATICS 4PM1-02.pdf"
-    },
-    "GCSE PHYSICAL EDUCATION": {
-      "FITNESS AND BODY SYSTEMS - GCSE PHYSICAL EDUCATION 1PE0/01": "templates/covers/GCSE PHYSICAL EDUCATION 1PE0-01.pdf",
-      "HEALTH AND PERFORMANCE - GCSE PHYSICAL EDUCATION 1PE0/02": "templates/covers/GCSE PHYSICAL EDUCATION 1PE0-02.pdf",
-      "PRACTICAL PERFORMANCE - GCSE PHYSICAL EDUCATION 1PE0/03": "templates/covers/GCSE PHYSICAL EDUCATION 1PE0-03.pdf",
-      "PERSONAL EXERCISE PROG. - GCSE PHYSICAL EDUCATION 1PE0/04": "templates/covers/GCSE PHYSICAL EDUCATION 1PE0-04.pdf"
-    },
-    "HISTORY": {
-      "DEPTH STUDIES - HISTORY 4HI1/01": "templates/covers/HISTORY 4HI1-01.pdf",
-      "INVESTIGATION & BREADTH STUDIES - HISTORY 4HI1/02": "templates/covers/HISTORY 4HI1-02.pdf"
-    },
-    "HISTORY (MODULAR)": {
-      "DEPTH STUDIES - HISTORY (MODULAR) 4WHI1/01": "templates/covers/HISTORY (MODULAR) 4WHI1-01.pdf",
-      "INVESTIGATION & BREADTH STUDIES - HISTORY (MODULAR) 4WHI1/02": "templates/covers/HISTORY (MODULAR) 4WHI1-02.pdf"
-    },
-    "MATHEMATICS A": {
-      "WRITTEN PAPER 1H - MATHEMATICS A 4MA1/1H": "templates/covers/MATHEMATICS A 4MA1-1H.pdf",
-      "WRITTEN PAPER 2H - MATHEMATICS A 4MA1/2H": "templates/covers/MATHEMATICS A 4MA1-2H.pdf",
-      "WRITTEN PAPER 1F - MATHEMATICS A 4MA1/1F": "templates/covers/MATHEMATICS A 4MA1-1F.pdf",
-      "WRITTEN PAPER 2F - MATHEMATICS A 4MA1/2F": "templates/covers/MATHEMATICS A 4MA1-2F.pdf"
-    },
-    "PHYSICS TRIPPLE": {
-      "WRITTEN PAPER 1P - PHYSICS TRIPPLE 4PH1/1P": "templates/covers/PHYSICS TRIPPLE 4PH1-1P.pdf",
-      "WRITTEN PAPER 2P - PHYSICS TRIPPLE 4PH1/2P": "templates/covers/PHYSICS TRIPPLE 4PH1-2P.pdf"
-    },
-    "SCIENCE (DOUBLE AWARD)": {
-      "WRITTEN PAPER 1B - SCIENCE (DOUBLE AWARD) 4SD0/1B": "templates/covers/SCIENCE (DOUBLE AWARD) 4SD0-1B.pdf",
-      "WRITTEN PAPER 1C - SCIENCE (DOUBLE AWARD) 4SD0/1C": "templates/covers/SCIENCE (DOUBLE AWARD) 4SD0-1C.pdf",
-      "WRITTEN PAPER 1P - SCIENCE (DOUBLE AWARD) 4SD0/1P": "templates/covers/SCIENCE (DOUBLE AWARD) 4SD0-1P.pdf"
-    },
-    "SCIENCE (SINGLE AWARD)": {
-      "WRITTEN PAPER 1B - SCIENCE (SINGLE AWARD) 4SS0/1B": "templates/covers/SCIENCE (SINGLE AWARD) 4SS0-1B.pdf",
-      "WRITTEN PAPER 1C - SCIENCE (SINGLE AWARD) 4SS0/1C": "templates/covers/SCIENCE (SINGLE AWARD) 4SS0-1C.pdf",
-      "WRITTEN PAPER 1P - SCIENCE (SINGLE AWARD) 4SS0/1P": "templates/covers/SCIENCE (SINGLE AWARD) 4SS0-1P.pdf"
+    "subjects": {
+      "Other Exam (Blank / Custom)": {
+        "Blank / Custom Paper": {
+          "blank": true,
+          "fields": {}
+        }
+      },
+      "Biology": {
+        "4BI1/1B 4SD0/1B": {
+          "fields": {
+            "date": null,
+            "subject_name": "Biology",
+            "exam_unit_code": "UNIT: 4BI1\nScience (Double Award) 4SD0",
+            "paper_number_code": "PAPER: 1B",
+            "full_exam_code": "4BI1/1B 4SD0/1B",
+            "equipment": "Calculator, ruler",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nShow all the steps in any calculations and state the units.",
+            "information": "The total mark for this paper is 110.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        },
+        "4BI1/2B": {
+          "fields": {
+            "date": null,
+            "subject_name": "Biology",
+            "exam_unit_code": "UNIT: 4BI1",
+            "paper_number_code": "PAPER: 2B",
+            "full_exam_code": "4BI1/2B",
+            "equipment": "Calculator, ruler",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nShow all the steps in any calculations and state the units.",
+            "information": "The total mark for this paper is 70.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 15 minutes"
+          }
+        }
+      },
+      "Chemistry": {
+        "4CH1/1C 4SD0/1C": {
+          "fields": {
+            "date": null,
+            "subject_name": "Chemistry",
+            "exam_unit_code": "UNIT: 4CH1\nScience (Double Award) 4SD0",
+            "paper_number_code": "PAPER: 1C",
+            "full_exam_code": "4CH1/1C 4SD0/1C",
+            "equipment": "Calculator, ruler",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nShow all the steps in any calculations and state the units.",
+            "information": "The total mark for this paper is 110.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        },
+        "4CH1/2C": {
+          "fields": {
+            "date": null,
+            "subject_name": "Chemistry",
+            "exam_unit_code": "UNIT: 4CH1",
+            "paper_number_code": "PAPER: 2C",
+            "full_exam_code": "4CH1/2C",
+            "equipment": "Calculator",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nShow all the steps in any calculations and state the units.",
+            "information": "The total mark for this paper is 70.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 15 minutes"
+          }
+        }
+      },
+      "English Literature": {
+        "4ET1/01": {
+          "fields": {
+            "date": null,
+            "subject_name": "English Literature",
+            "exam_unit_code": "4ET1",
+            "paper_number_code": "PAPER 1: Poetry and Modern Prose",
+            "full_exam_code": "4ET1/01",
+            "equipment": null,
+            "instructions": null,
+            "information": "Question Booklet Do not return this Booklet with your Answer Booklet.",
+            "advice": null,
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        }
+      },
+      "Further Pure Mathematics": {
+        "4PM1/01": {
+          "fields": {
+            "date": null,
+            "subject_name": "Further Pure Mathematics",
+            "exam_unit_code": "4PM1",
+            "paper_number_code": "PAPER 1",
+            "full_exam_code": "4PM1/01",
+            "equipment": "Calculators may be used.",
+            "instructions": "Use black ink or ball-point pen.\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nWithout sufficient working, correct answers may be awarded no marks.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nYou must NOT write anything on the formulae page.\nAnything you write on the formulae page will gain NO credit.",
+            "information": "The total mark for this paper is 100.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        },
+        "4PM1/02": {
+          "fields": {
+            "date": null,
+            "subject_name": "Further Pure Mathematics",
+            "exam_unit_code": "4PM1",
+            "paper_number_code": "PAPER 2",
+            "full_exam_code": "4PM1/02",
+            "equipment": "Calculators may be used.",
+            "instructions": "Use black ink or ball-point pen.\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nWithout sufficient working, correct answers may be awarded no marks.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nYou must NOT write anything on the formulae page.\nAnything you write on the formulae page will gain NO credit.",
+            "information": "The total mark for this paper is 100.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        }
+      },
+      "Physical Education": {
+        "1PE0/01": {
+          "fields": {
+            "date": null,
+            "subject_name": "Physical Education",
+            "exam_unit_code": "1PE0",
+            "paper_number_code": "COMPONENT 1: Fitness and Body Systems",
+            "full_exam_code": "1PE0/01",
+            "equipment": "You do not need any other materials.",
+            "instructions": "Use black ink or ball-point pen.\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer ALL questions in Sections A, B and C.\nAnswer the questions in the spaces provided\n– there may be more space than you need.",
+            "information": "The total mark for this paper is 80.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 30 minutes"
+          }
+        },
+        "1PE0/02": {
+          "fields": {
+            "date": null,
+            "subject_name": "Physical Education",
+            "exam_unit_code": "1PE0",
+            "paper_number_code": "COMPONENT 2: Health and Performance",
+            "full_exam_code": "1PE0/02",
+            "equipment": "You do not need any other materials.",
+            "instructions": "Use black ink or ball-point pen.\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer ALL questions in Sections A, B and C.\nAnswer the questions in the spaces provided.\n– there may be more space than you need.",
+            "information": "The total mark for this paper is 60.\nThe marks for each question are shown in brackets.\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 15 minutes"
+          }
+        }
+      },
+      "History (Modular) Level 1/2": {
+        "4WHI1/01": {
+          "fields": {
+            "date": null,
+            "subject_name": "History (Modular) Level 1/2",
+            "exam_unit_code": "UNIT 1: Depth Studies",
+            "paper_number_code": "Questions and Extracts Booklet",
+            "full_exam_code": "4WHI1/01",
+            "equipment": null,
+            "instructions": null,
+            "information": null,
+            "advice": null,
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 30 minutes"
+          }
+        },
+        "4WHI2/01": {
+          "fields": {
+            "date": null,
+            "subject_name": "History (Modular) Level 1/2",
+            "exam_unit_code": "UNIT 2: Investigation and Breadth Studies",
+            "paper_number_code": "Questions, Sources and Extracts Booklet",
+            "full_exam_code": "4WHI2/01",
+            "equipment": null,
+            "instructions": null,
+            "information": null,
+            "advice": null,
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 30 minutes"
+          }
+        }
+      },
+      "History Level 1/2": {
+        "4HI1/01": {
+          "fields": {
+            "date": null,
+            "subject_name": "History Level 1/2",
+            "exam_unit_code": "PAPER 1: Depth Studies",
+            "paper_number_code": "Questions and Extracts Booklet",
+            "full_exam_code": "4HI1/01",
+            "equipment": null,
+            "instructions": null,
+            "information": null,
+            "advice": null,
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 30 minutes"
+          }
+        },
+        "4HI1/02": {
+          "fields": {
+            "date": null,
+            "subject_name": "History Level 1/2",
+            "exam_unit_code": "PAPER 2: Investigation and Breadth Studies",
+            "paper_number_code": "Questions, Sources and Extracts Booklet",
+            "full_exam_code": "4HI1/02",
+            "equipment": null,
+            "instructions": null,
+            "information": null,
+            "advice": null,
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 30 minutes"
+          }
+        }
+      },
+      "Mathematics A": {
+        "4MA1/1F": {
+          "fields": {
+            "date": null,
+            "subject_name": "Mathematics A",
+            "exam_unit_code": "PAPER 1F",
+            "paper_number_code": "Foundation Tier",
+            "full_exam_code": "4MA1/1F",
+            "equipment": "Ruler graduated in centimetres and millimetres, protractor, pair of compasses, pen, HB pencil, eraser, calculator. Tracing paper may be used.",
+            "instructions": "Use black ink or ball-point pen.\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nWithout sufficient working, correct answers may be awarded no marks.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nCalculators may be used.\nYou must NOT write anything on the formulae page. Anything you write on the formulae page will gain NO credit.",
+            "information": "The total mark for this paper is 100.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        },
+        "4MA1/1H": {
+          "fields": {
+            "date": null,
+            "subject_name": "Mathematics A",
+            "exam_unit_code": "PAPER 1H",
+            "paper_number_code": "Higher Tier",
+            "full_exam_code": "4MA1/1H",
+            "equipment": "Ruler graduated in centimetres and millimetres, protractor, pair of compasses, pen, HB pencil, eraser, calculator. Tracing paper may be used.",
+            "instructions": "Use black ink or ball-point pen.\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nWithout sufficient working, correct answers may be awarded no marks.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nCalculators may be used.\nYou must NOT write anything on the formulae page. Anything you write on the formulae page will gain NO credit.",
+            "information": "The total mark for this paper is 100.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        },
+        "4MA1/2F": {
+          "fields": {
+            "date": null,
+            "subject_name": "Mathematics A",
+            "exam_unit_code": "PAPER 2F",
+            "paper_number_code": "Foundation Tier",
+            "full_exam_code": "4MA1/2F",
+            "equipment": "Ruler graduated in centimetres and millimetres, protractor, pair of compasses, pen, HB pencil, eraser, calculator. Tracing paper may be used.",
+            "instructions": "Use black ink or ball-point pen.\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nWithout sufficient working, correct answers may be awarded no marks.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nCalculators may be used.\nYou must NOT write anything on the formulae page.\nAnything you write on the formulae page will gain NO credit.",
+            "information": "The total mark for this paper is 100.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        },
+        "4MA1/2H": {
+          "fields": {
+            "date": null,
+            "subject_name": "Mathematics A",
+            "exam_unit_code": "PAPER 2H",
+            "paper_number_code": "Higher Tier",
+            "full_exam_code": "4MA1/2H",
+            "equipment": "Ruler graduated in centimetres and millimetres, protractor, pair of compasses, pen, HB pencil, eraser, calculator. Tracing paper may be used.",
+            "instructions": "Use black ink or ball-point pen.\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nWithout sufficient working, correct answers may be awarded no marks.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nCalculators may be used.\nYou must NOT write anything on the formulae page.\nAnything you write on the formulae page will gain NO credit.",
+            "information": "The total mark for this paper is 100.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        }
+      },
+      "Physics": {
+        "4PH1/1P 4SD0/1P": {
+          "fields": {
+            "date": null,
+            "subject_name": "Physics",
+            "exam_unit_code": "UNIT: 4PH1\nScience (Double Award) 4SD0",
+            "paper_number_code": "PAPER: 1P",
+            "full_exam_code": "4PH1/1P 4SD0/1P",
+            "equipment": "Ruler, calculator, Equation Booklet (enclosed)",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nShow all the steps in any calculations and state the units.",
+            "information": "The total mark for this paper is 110.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        },
+        "4PH1/2P": {
+          "fields": {
+            "date": null,
+            "subject_name": "Physics",
+            "exam_unit_code": "UNIT: 4PH1",
+            "paper_number_code": "PAPER: 2P",
+            "full_exam_code": "4PH1/2P",
+            "equipment": "Ruler, calculator, Equation Booklet (enclosed)",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nShow all the steps in any calculations and state the units.",
+            "information": "The total mark for this paper is 70.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 15 minutes"
+          }
+        }
+      },
+      "Science (Double Award)": {
+        "4SD0/1B": {
+          "fields": {
+            "date": null,
+            "subject_name": "Biology",
+            "exam_unit_code": "UNIT: 4BI1\nScience (Double Award) 4SD0",
+            "paper_number_code": "PAPER: 1B",
+            "full_exam_code": "4BI1/1B 4SD0/1B",
+            "equipment": "Calculator, ruler",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nShow all the steps in any calculations and state the units.",
+            "information": "The total mark for this paper is 110.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        },
+        "4SD0/1C": {
+          "fields": {
+            "date": null,
+            "subject_name": "Chemistry",
+            "exam_unit_code": "UNIT: 4CH1\nScience (Double Award) 4SD0",
+            "paper_number_code": "PAPER: 1C",
+            "full_exam_code": "4CH1/1C 4SD0/1C",
+            "equipment": "Calculator, ruler",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nShow all the steps in any calculations and state the units.",
+            "information": "The total mark for this paper is 110.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        },
+        "4SD0/1P": {
+          "fields": {
+            "date": null,
+            "subject_name": "Physics",
+            "exam_unit_code": "UNIT: 4PH1\nScience (Double Award) 4SD0",
+            "paper_number_code": "PAPER: 1P",
+            "full_exam_code": "4PH1/1P 4SD0/1P",
+            "equipment": "Ruler, calculator, Equation Booklet (enclosed)",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nShow all the steps in any calculations and state the units.",
+            "information": "The total mark for this paper is 110.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 2 hours"
+          }
+        }
+      },
+      "Science (Single Award)": {
+        "4SS0/1B": {
+          "fields": {
+            "date": null,
+            "subject_name": "Science (Single Award)",
+            "exam_unit_code": "Biology",
+            "paper_number_code": "PAPER: 1B",
+            "full_exam_code": "4SS0/1B",
+            "equipment": "Calculator, ruler",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nShow all the steps in any calculations and state the units.",
+            "information": "The total mark for this paper is 60.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 10 minutes"
+          }
+        },
+        "4SS0/1C": {
+          "fields": {
+            "date": null,
+            "subject_name": "Science (Single Award)",
+            "exam_unit_code": "Chemistry",
+            "paper_number_code": "PAPER: 1C",
+            "full_exam_code": "4SS0/1C",
+            "equipment": "Calculator",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nCalculators may be used.",
+            "information": "The total mark for this paper is 60.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 10 minutes"
+          }
+        },
+        "4SS0/1P": {
+          "fields": {
+            "date": null,
+            "subject_name": "Science (Single Award)",
+            "exam_unit_code": "Physics",
+            "paper_number_code": "PAPER: 1P",
+            "full_exam_code": "4SS0/1P",
+            "equipment": "Calculator, ruler, Equation Booklet (enclosed)",
+            "instructions": "Use black ink or ball-point pen.\nIf pencil is used for diagrams/sketches/graphs it must be dark (HB or B).\nFill in the boxes at the top of this page with your name, centre number and candidate number.\nAnswer all questions.\nAnswer the questions in the spaces provided\n– there may be more space than you need.\nShow all the steps in any calculations and state the units.\nCalculators may be used.",
+            "information": "The total mark for this paper is 60.\nThe marks for each question are shown in brackets\n– use this as a guide as to how much time to spend on each question.",
+            "advice": "Read each question carefully before you start to answer it.\nWrite your answers neatly and in good English.\nTry to answer every question.\nCheck your answers if you have time at the end.",
+            "morning_or_afternoon_and_exam_time": "Time: 1 hour 10 minutes"
+          }
+        }
+      }
     }
   }
 }
