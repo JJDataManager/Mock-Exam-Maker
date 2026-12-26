@@ -1,5 +1,5 @@
 {
-  "AQA": {
+  "AQA (GCSE)": {
     "subjects": {
       "Other Exam (Blank / Custom)": {
         "Blank / Custom Paper": {
@@ -98,7 +98,7 @@
       }
     }
   },
-  "Cambridge": {
+  "Cambridge (IGCSE)": {
     "subjects": {
       "Other Exam (Blank / Custom)": {
         "Blank / Custom Paper": {
@@ -496,7 +496,153 @@
       }
     }
   },
-  "Pearson Edexcel": {
+  "Cambridge (AS-Level)": {
+    "subjects": {
+      "Other Exam (Blank / Custom)": {
+        "Blank / Custom Paper": {
+          "blank": true,
+          "fields": {}
+        }
+      },
+      "BUSINESS": {
+        "9609/12": {
+          "fields": {
+            "exam_subject_name": "BUSINESS",
+            "exam_paper": "Paper 1 Business Concepts 1",
+            "mock_exam_text": null,
+            "exam_code": "9609/12",
+            "exam_length": "1 hour 15 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the enclosed answer booklet.",
+            "materials_needed": "You will need: Answer booklet (enclosed)",
+            "instructions": "Answer five questions in total:\nSection A: answer all questions.\nSection B: answer one question.\nFollow the instructions on the front cover of the answer booklet. If you need additional answer paper, ask the invigilator for a continuation booklet.",
+            "information": "The total mark for this paper is 40.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        },
+        "9609/22": {
+          "fields": {
+            "exam_subject_name": "BUSINESS",
+            "exam_paper": "Paper 2 Business Concepts 2",
+            "mock_exam_text": null,
+            "exam_code": "9609/22",
+            "exam_length": "1 hour 30 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the enclosed answer booklet.",
+            "materials_needed": "You will need: Answer booklet (enclosed)",
+            "instructions": "Answer all questions.\nFollow the instructions on the front cover of the answer booklet. If you need additional answer paper, ask the invigilator for a continuation booklet.",
+            "information": "The total mark for this paper is 60.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        }
+      },
+      "GEOGRAPHY": {
+        "9696/11": {
+          "fields": {
+            "exam_subject_name": "GEOGRAPHY",
+            "exam_paper": "Paper 1 Core Physical Geography",
+            "mock_exam_text": null,
+            "exam_code": "9696/11",
+            "exam_length": "1 hour 30 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the enclosed answer booklet.",
+            "materials_needed": "You will need: Answer booklet (enclosed)\nInsert (enclosed)",
+            "instructions": "Answer four questions in total:\nSection A: answer all questions.\nSection B: answer one question.\nFollow the instructions on the front cover of the answer booklet. If you need additional answer paper, ask the invigilator for a continuation booklet.\nSketch maps and diagrams should be drawn whenever they serve to illustrate an answer.",
+            "information": "The total mark for this paper is 60.\nThe number of marks for each question or part question is shown in brackets [ ].\nThe insert contains all the resources referred to in the questions.",
+            "number_of_pages": null
+          }
+        },
+        "9696/21": {
+          "fields": {
+            "exam_subject_name": "GEOGRAPHY",
+            "exam_paper": "Paper 2 Core Human Geography",
+            "mock_exam_text": null,
+            "exam_code": "9696/21",
+            "exam_length": "1 hour 30 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the enclosed answer booklet.",
+            "materials_needed": "You will need: Answer booklet (enclosed)\nInsert (enclosed)",
+            "instructions": "Answer four questions in total:\nSection A: answer all questions.\nSection B: answer one question.\nFollow the instructions on the front cover of the answer booklet. If you need additional answer paper, ask the invigilator for a continuation booklet.\nSketch maps and diagrams should be drawn whenever they serve to illustrate an answer.",
+            "information": "The total mark for this paper is 60.\nThe number of marks for each question or part question is shown in brackets [ ].\nThe insert contains all the resources referred to in the questions.\n\nLICs = low income countries.\nMICs = middle income countries.\nHICs = high income countries.",
+            "number_of_pages": null
+          }
+        }
+      },
+      "PSYCHOLOGY": {
+        "9990/11": {
+          "fields": {
+            "exam_subject_name": "PSYCHOLOGY",
+            "exam_paper": "Paper 1 Approaches, Issues and Debates",
+            "mock_exam_text": null,
+            "exam_code": "9990/11",
+            "exam_length": "1 hour 30 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen. You may use an HB pencil for any diagrams or graphs.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen. Do not use correction fluid or tape.\nDo not write on any bar codes.",
+            "information": "The total mark for this paper is 60.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        },
+        "9990/21": {
+          "fields": {
+            "exam_subject_name": "PSYCHOLOGY",
+            "exam_paper": "Paper 2 Research Methods",
+            "mock_exam_text": null,
+            "exam_code": "9990/21",
+            "exam_length": "1 hour 30 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen. You may use an HB pencil for any diagrams or graphs.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen. Do not use correction fluid or tape.\nDo not write on any bar codes.",
+            "information": "The total mark for this paper is 60.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        }
+      },
+      "THINKING SKILLS": {
+        "9694/12": {
+          "fields": {
+            "exam_subject_name": "THINKING SKILLS",
+            "exam_paper": "Paper 1 Problem Solving",
+            "mock_exam_text": null,
+            "exam_code": "9694/12",
+            "exam_length": "1 hour 30 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "No additional materials are needed.",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen. Do not use correction fluid or tape.\nDo not write on any bar codes.\nYou may use a calculator.\nShow your working.\nWhere a final answer is incorrect or missing, you may still be awarded marks for correct steps towards a solution.\nIn some questions, if you do not show your working, full marks will not be awarded.",
+            "information": "The total mark for this paper is 50.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        },
+        "9694/22": {
+          "fields": {
+            "exam_subject_name": "THINKING SKILLS",
+            "exam_paper": "Paper 2 Critical Thinking",
+            "mock_exam_text": null,
+            "exam_code": "9694/22",
+            "exam_length": "1 hour 45 minutes",
+            "where_to_answer_paper_or_lined": "You must answer on the enclosed answer booklet.",
+            "materials_needed": "You will need: Answer booklet (enclosed)",
+            "instructions": "Answer all questions.\nFollow the instructions on the front cover of the answer booklet. If you need additional answer paper, ask the invigilator for a continuation booklet.",
+            "information": "The total mark for this paper is 50.\nThe number of marks for each question or part question is shown in brackets [ ].",
+            "number_of_pages": null
+          }
+        }
+      },
+      "TRAVEL & TOURISM": {
+        "9395/12": {
+          "fields": {
+            "exam_subject_name": "TRAVEL & TOURISM",
+            "exam_paper": "Paper 1 Themes and Concepts",
+            "mock_exam_text": null,
+            "exam_code": "9395/12",
+            "exam_length": "2 hours",
+            "where_to_answer_paper_or_lined": "You must answer on the question paper.",
+            "materials_needed": "You will need: Insert (enclosed)",
+            "instructions": "Answer all questions.\nUse a black or dark blue pen.\nWrite your name, centre number and candidate number in the boxes at the top of the page.\nWrite your answer to each question in the space provided.\nDo not use an erasable pen. Do not use correction fluid or tape.\nDo not write on any bar codes.",
+            "information": "The total mark for this paper is 75.\nThe number of marks for each question or part question is shown in brackets [ ].\nThe insert contains all the figures referred to in the questions.",
+            "number_of_pages": null
+          }
+        }
+      }
+    }
+  },
+  "Pearson Edexcel (IGCSE)": {
     "subjects": {
       "Other Exam (Blank / Custom)": {
         "Blank / Custom Paper": {

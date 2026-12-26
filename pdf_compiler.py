@@ -10,31 +10,41 @@ from reportlab.lib.units import mm
 from reportlab.lib.utils import ImageReader, simpleSplit
 
 
+_AQA_LOGO_LAYOUT: dict = {
+    "base_y_pt": 22.0,
+    "box_h_pt": 68.0,
+    "box_w_pt": 185.0,
+    "margin_left": 45.0,
+    "margin_right": 550.0,
+    "align": "Right",
+}
+
+_CAMBRIDGE_LOGO_LAYOUT: dict = {
+    "base_y_pt": 22.0,
+    "box_h_pt": 62.0,
+    "box_w_pt": 200.0,
+    "margin_left": 55.0,
+    "margin_right": 540.0,
+    "align": "Left",
+}
+
+_EDEXCEL_LOGO_LAYOUT: dict = {
+    "base_y_pt": 88.0,
+    "box_h_pt": 64.0,
+    "box_w_pt": 98.0,
+    "margin_left": 112.0,
+    "margin_right": 522.0,
+    "align": "Right",
+}
+
 COVER_LOGO_DEFAULTS: dict[str, dict] = {
-    "AQA": {
-        "base_y_pt": 22.0,
-        "box_h_pt": 68.0,
-        "box_w_pt": 185.0,
-        "margin_left": 45.0,
-        "margin_right": 550.0,
-        "align": "Right",
-    },
-    "Cambridge": {
-        "base_y_pt": 22.0,
-        "box_h_pt": 62.0,
-        "box_w_pt": 200.0,
-        "margin_left": 55.0,
-        "margin_right": 540.0,
-        "align": "Left",
-    },
-    "Pearson Edexcel": {
-        "base_y_pt": 88.0,
-        "box_h_pt": 64.0,
-        "box_w_pt": 98.0,
-        "margin_left": 112.0,
-        "margin_right": 522.0,
-        "align": "Right",
-    },
+    "AQA": dict(_AQA_LOGO_LAYOUT),
+    "AQA (GCSE)": dict(_AQA_LOGO_LAYOUT),
+    "Cambridge": dict(_CAMBRIDGE_LOGO_LAYOUT),
+    "Cambridge (IGCSE)": dict(_CAMBRIDGE_LOGO_LAYOUT),
+    "Cambridge (AS-Level)": dict(_CAMBRIDGE_LOGO_LAYOUT),
+    "Pearson Edexcel": dict(_EDEXCEL_LOGO_LAYOUT),
+    "Pearson Edexcel (IGCSE)": dict(_EDEXCEL_LOGO_LAYOUT),
 }
 
 DEFAULT_COVER_LOGO_LAYOUT: dict = {

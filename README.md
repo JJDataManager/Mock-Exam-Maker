@@ -1,9 +1,9 @@
-# Mock Exam Maker (v2.0.0)
+# Mock Exam Maker (v2.1.0)
 
 A desktop application for teachers to assemble custom mock exam papers and export them as unified, print-ready A4 PDFs.
 
 ## Features
-- **Sanitized Exam Board Cover Sheets:** Supports **AQA**, **Cambridge**, and **Pearson Edexcel** using fillable, trademark-free mock exam cover templates (plus custom/blank cover PDFs). Paper-specific guidance, codes, and official durations pre-fill automatically and can be edited freely before applying.
+- **Sanitized Exam Board Cover Sheets:** Supports **AQA (GCSE)**, **Cambridge (IGCSE & AS-Level)**, and **Pearson Edexcel (IGCSE)** using fillable, trademark-free mock exam cover templates (plus custom/blank cover PDFs). Paper-specific guidance, codes, and official durations pre-fill automatically and can be edited freely before applying.
 - **School Logo Inserter:** Insert your school's logo onto the exam cover sheet with automatic board-aware header sizing and live position/size adjustment.
 - **Insert Pages or Cropped Questions from Existing PDFs:** Browse any past paper PDF, preview pages, and insert either a full page or drag a selection box to crop a single question.
 - **Modular Custom Question Builder (with Live Draft Preview):** Build multi-part questions combining text blocks, diagrams, and auto-labelled subparts (`(a)`, `(b)`, `(i)`...) with marks and dotted/solid answer lines, previewed live while drafting.

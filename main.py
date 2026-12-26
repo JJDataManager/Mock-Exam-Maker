@@ -97,7 +97,7 @@ def is_dark_theme_active(theme_pref: str = "System") -> bool:
     return app.palette().color(QPalette.Window).lightness() < 128
 
 
-APP_VERSION = "v2.0.0"
+APP_VERSION = "v2.1.0"
 GITHUB_OWNER = "JJDataManager"
 GITHUB_REPO = "Mock-Exam-Maker"
 LATEST_RELEASE_API = f"https://api.github.com/repos/{GITHUB_OWNER}/{GITHUB_REPO}/releases/latest"
@@ -106,14 +106,40 @@ RELEASES_PAGE_URL = f"https://github.com/{GITHUB_OWNER}/{GITHUB_REPO}/releases/l
 OTHER_SUBJECT_LABEL = "Other Exam (Blank / Custom)"
 OTHER_PAPER_LABEL = "Blank / Custom Paper"
 
-BOARD_COVER_FILES = {
-    "AQA": os.path.join("templates", "covers", "AQA Cover_2.pdf"),
-    "Cambridge": os.path.join("templates", "covers", "Cambridge Cover_2.pdf"),
-    "Pearson Edexcel": os.path.join("templates", "covers", "Pearson Edexcel Cover_2.pdf"),
+LEGACY_BOARD_ALIASES: dict[str, str] = {
+    "AQA": "AQA (GCSE)",
+    "Cambridge": "Cambridge (IGCSE)",
+    "Pearson Edexcel": "Pearson Edexcel (IGCSE)",
 }
 
+
+def normalize_board_name(board: str) -> str:
+    """Maps legacy v2.0.0 board names (e.g. 'AQA', 'Cambridge', 'Pearson Edexcel') to current board keys."""
+    return LEGACY_BOARD_ALIASES.get(board, board)
+
+
+BOARD_COVER_FILES = {
+    "AQA (GCSE)": os.path.join("templates", "covers", "AQA Cover_2.pdf"),
+    "Cambridge (IGCSE)": os.path.join("templates", "covers", "Cambridge Cover_2.pdf"),
+    "Cambridge (AS-Level)": os.path.join("templates", "covers", "Cambridge AS-Level Cover_2.pdf"),
+    "Pearson Edexcel (IGCSE)": os.path.join("templates", "covers", "Pearson Edexcel Cover_2.pdf"),
+}
+
+_CAMBRIDGE_COVER_FIELDS = [
+    "exam_subject_name",
+    "exam_paper",
+    "mock_exam_text",
+    "exam_code",
+    "exam_length",
+    "where_to_answer_paper_or_lined",
+    "materials_needed",
+    "instructions",
+    "information",
+    "number_of_pages",
+]
+
 BOARD_FIELDS: dict[str, list[str]] = {
-    "AQA": [
+    "AQA (GCSE)": [
         "exam_subject_name",
         "exam_tier_higher_or_foundation",
         "exam_tier_paper-number_name",
@@ -128,19 +154,9 @@ BOARD_FIELDS: dict[str, list[str]] = {
         "question_marks",
         "total_question_marks",
     ],
-    "Cambridge": [
-        "exam_subject_name",
-        "exam_paper",
-        "mock_exam_text",
-        "exam_code",
-        "exam_length",
-        "where_to_answer_paper_or_lined",
-        "materials_needed",
-        "instructions",
-        "information",
-        "number_of_pages",
-    ],
-    "Pearson Edexcel": [
+    "Cambridge (IGCSE)": list(_CAMBRIDGE_COVER_FIELDS),
+    "Cambridge (AS-Level)": list(_CAMBRIDGE_COVER_FIELDS),
+    "Pearson Edexcel (IGCSE)": [
         "date",
         "subject_name",
         "exam_unit_code",
@@ -910,6 +926,7 @@ class ExamBuilderWindow(QMainWindow):
         if custom_only:
             return get_pdf_form_fields(pdf_path) if (pdf_path and os.path.exists(pdf_path)) else []
 
+        board = normalize_board_name(board)
         board_list = list(BOARD_FIELDS.get(board, []))
         seen = set(board_list)
         if pdf_path and os.path.exists(pdf_path):
@@ -947,6 +964,7 @@ class ExamBuilderWindow(QMainWindow):
         return saved_fields, paper_suggestions, cover_override
 
     def _resolve_cover_path(self, board: str, raw_path: str = "") -> str:
+        board = normalize_board_name(board)
         if raw_path:
             resolved = resource_path(raw_path)
             if os.path.exists(resolved):
@@ -1460,6 +1478,7 @@ class ExamBuilderWindow(QMainWindow):
             self._on_board_changed(self.combo_board.currentText())
 
     def _get_board_subjects_dict(self, board_name: str) -> dict:
+        board_name = normalize_board_name(board_name)
         board_obj = self.boards_data.get(board_name, {})
         if not isinstance(board_obj, dict):
             return {}
@@ -1705,7 +1724,8 @@ class ExamBuilderWindow(QMainWindow):
         if row < 0 or row >= len(self.blocks) or self.blocks[row].get("type") != "cover":
             return
         block = self.blocks[row]
-        board = block.get("board", self.combo_board.currentText())
+        board = normalize_board_name(block.get("board", self.combo_board.currentText()))
+        block["board"] = board
         subj = block.get("subject", self.combo_subject.currentText())
         paper = block.get("paper", self.combo_paper.currentText())
         is_custom = bool(block.get("custom_cover", False))
@@ -2617,12 +2637,15 @@ class ExamBuilderWindow(QMainWindow):
 
         # Re-resolve bundled cover paths if a project was saved on another machine or PyInstaller temp dir
         for block in loaded:
-            if block.get("type") == "cover" and not block.get("custom_cover"):
-                tpl = block.get("template_path", "")
-                if not tpl or not os.path.exists(tpl):
-                    resolved = self._resolve_cover_path(block.get("board", ""))
-                    if resolved and os.path.exists(resolved):
-                        block["template_path"] = resolved
+            if block.get("type") == "cover":
+                if block.get("board"):
+                    block["board"] = normalize_board_name(str(block["board"]))
+                if not block.get("custom_cover"):
+                    tpl = block.get("template_path", "")
+                    if not tpl or not os.path.exists(tpl):
+                        resolved = self._resolve_cover_path(block.get("board", ""))
+                        if resolved and os.path.exists(resolved):
+                            block["template_path"] = resolved
 
         self._composer_clear(switch_preview=False)
         self._undo_stack.clear()
